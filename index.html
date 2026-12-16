@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b10">
+  <title>Hamza Qureshi — Creative Web Developer</title>
+  <meta name="description" content="Hamza Qureshi — Front-end and WordPress developer portfolio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="topline"><span>HQ<span class="lime">.</span></span><span class="availability"><i></i> AVAILABLE FOR OPPORTUNITIES</span></div>
+  <div class="progress"><span id="progressBar"></span></div>
+  <div class="world" aria-hidden="true"><canvas id="scene"></canvas><div class="world-vignette"></div></div>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <nav class="menu" id="menu">
+    <a href="#home">01 / Home</a><a href="#about">02 / About</a><a href="#skills">03 / Skills</a><a href="#work">04 / Selected work</a><a href="#contact">05 / Contact</a>
+  </nav>
+
+  <main id="scrollRoot">
+    <section class="panel hero active" id="home" data-scene="0">
+      <div class="eyebrow"><span class="eyebrow-line"></span> PORTFOLIO / 2026</div>
+      <div class="hero-copy">
+        <p class="intro">HELLO, I'M HAMZA</p>
+        <h1>Building<br><span class="outline">digital</span> experiences<span class="lime">.</span></h1>
+        <p class="lead">I turn ideas into clean, responsive and engaging websites with thoughtful details and purposeful motion.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↗</span></a><a class="text-link" href="#contact">Let's talk <span>↗</span></a></div>
+      </div>
+      <div class="hero-index"><span>SCROLL TO EXPLORE</span><b>01 — 05</b></div>
+      <div class="side-note">WORDPRESS / FRONT-END / UI DEVELOPMENT</div>
+    </section>
+
+    <section class="panel" id="about" data-scene="1">
+      <div class="section-kicker">01 — THE PERSON</div>
+      <div class="section-copy">
+        <p class="mini-label">A LITTLE ABOUT ME</p>
+        <h2>Design-minded.<br><span class="lime">Code-driven.</span></h2>
+        <p class="body-copy">I'm a web developer focused on building useful, polished digital experiences. I work across WordPress, Elementor, HTML, CSS and JavaScript — bringing layouts to life while keeping responsiveness, usability and performance in mind.</p>
+        <div class="stat-row"><div><strong>UI</strong><span>Detail focused</span></div><div><strong>WP</strong><span>WordPress builds</span></div><div><strong>JS</strong><span>Interactive web</span></div></div>
+      </div>
+      <div class="floating-tag tag-one">CREATIVE THINKING</div><div class="floating-tag tag-two">PIXEL CARE</div>
+    </section>
+
+    <section class="panel" id="skills" data-scene="2">
+      <div class="section-kicker">02 — WHAT I DO</div>
+      <div class="section-copy wide">
+        <p class="mini-label">MY TOOLKIT</p><h2>Ideas into<br><span class="lime">interfaces.</span></h2>
+        <div class="skill-grid">
+          <div class="skill"><span>01</span><b>HTML & CSS</b><small>Structure / Styling / Responsive UI</small></div>
+          <div class="skill"><span>02</span><b>JavaScript</b><small>Interactions / Animation / DOM</small></div>
+          <div class="skill"><span>03</span><b>WordPress</b><small>Elementor / Theme customization</small></div>
+          <div class="skill"><span>04</span><b>UI Implementation</b><small>Layouts / Components / Polish</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="work" data-scene="3">
+      <div class="section-kicker">03 — SELECTED WORK</div>
+      <div class="section-copy wide">
+        <p class="mini-label">RECENT PROJECT EXPERIENCE</p><h2>Made with<br><span class="lime">purpose.</span></h2>
+        <div class="project-list">
+          <article class="project"><div class="project-no">01</div><div><h3>Healthcare Website Updates</h3><p>Responsive page improvements, content updates and interface refinements for a healthcare network website.</p><small>WORDPRESS · ELEMENTOR · CSS</small></div><span class="project-arrow">↗</span></article>
+          <article class="project"><div class="project-no">02</div><div><h3>Patient Feedback Form</h3><p>Custom-styled bilingual feedback form with structured fields and responsive two-column layout.</p><small>CONTACT FORM 7 · CSS · UI</small></div><span class="project-arrow">↗</span></article>
+          <article class="project"><div class="project-no">03</div><div><h3>Donation Homepage Concept</h3><p>Donation-focused homepage concept with clear content hierarchy and mobile-friendly sections.</p><small>WEB DESIGN · ELEMENTOR</small></div><span class="project-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel contact" id="contact" data-scene="4">
+      <div class="section-kicker">04 — NEXT CHAPTER</div>
+      <div class="section-copy">
+        <p class="mini-label">HAVE A PROJECT IN MIND?</p><h2>Let's make<br>something <span class="lime">great.</span></h2>
+        <p class="body-copy">Have an idea, a project or an opportunity? I'd be happy to hear from you.</p>
+        <a class="button primary" href="mailto:your.email@example.com">Get in touch <span>↗</span></a>
+        <div class="contact-meta"><span>EMAIL</span><a href="mailto:your.email@example.com">your.email@example.com</a></div>
+        <div class="contact-meta"><span>LINKEDIN</span><a href="#" target="_blank" rel="noreferrer">Add your LinkedIn profile ↗</a></div>
+      </div>
+      <footer>© 2026 HAMZA QURESHI <span>BUILT WITH CURIOSITY + CODE</span></footer>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
